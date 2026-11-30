@@ -57,6 +57,8 @@ node tools/make-icons.mjs               # пересобрать extension/icons
 
 Шрифты: [Inter](https://rsms.me/inter/) и [Source Serif 4](https://github.com/adobe-fonts/source-serif), лицензия SIL Open Font License (`extension/popup/fonts/`).
 
+При разработке этого программного обеспечения использовались ИИ-инструменты.
+
 ## Скриншот
 
 <p align="left">

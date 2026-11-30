@@ -57,6 +57,8 @@ node tools/make-icons.mjs               # rebuild extension/icons/icon*.png from
 
 Fonts: [Inter](https://rsms.me/inter/) and [Source Serif 4](https://github.com/adobe-fonts/source-serif), SIL Open Font License (`extension/popup/fonts/`).
 
+AI tools were used in the development of this software.
+
 ## Screenshot
 
 <p align="left">
